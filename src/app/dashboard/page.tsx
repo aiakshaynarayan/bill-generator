@@ -7,7 +7,7 @@ import { Card } from '@/components/ui/Card';
 import { Badge } from '@/components/ui/Badge';
 import { Tabs, TabsList, TabsTrigger, TabsContent } from '@/components/ui/Tabs';
 import { useApp } from '@/hooks/useApp';
-import { CreditCard, Wallet, History, Settings, Download, Trash2, FileText, Plus, Zap, Shield, Users, Crown, ChevronRight, CheckCircle, Zcn } from 'lucide-react';
+import { CreditCard, Wallet, History, Settings, Download, Trash2, FileText, Plus, Zap, Shield, Users, Crown, ChevronRight, CheckCircle } from 'lucide-react';
 import Link from 'next/link';
 import { cn } from '@/lib/utils';
 
