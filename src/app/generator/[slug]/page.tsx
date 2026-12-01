@@ -1,7 +1,6 @@
 import { Header, AnnouncementBanner } from '@/components/layout/Header';
 import { GeneratorStudio } from '@/components/generator/GeneratorStudio';
 import { getTemplateBySlug, allTemplates } from '@/lib/template-registry';
-import { AppProvider } from '@/hooks/useApp';
 import { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 
@@ -30,18 +29,16 @@ export default function GeneratorPage({ params }: GeneratorPageProps) {
   }
   
   return (
-    <AppProvider>
-      <div className="min-h-screen flex flex-col">
-        <AnnouncementBanner 
-          message="🎉 New: 12-Month Recurring Rent Receipts & Bulk Fuel Bills now available!" 
-          onDismiss={() => {}}
-        />
-        <Header />
-        <main className="flex-1">
-          <GeneratorStudio />
-        </main>
-      </div>
-    </AppProvider>
+    <div className="min-h-screen flex flex-col">
+      <AnnouncementBanner 
+        message="🎉 New: 12-Month Recurring Rent Receipts & Bulk Fuel Bills now available!" 
+        onDismiss={() => {}}
+      />
+      <Header />
+      <main className="flex-1">
+        <GeneratorStudio />
+      </main>
+    </div>
   );
 }
 
