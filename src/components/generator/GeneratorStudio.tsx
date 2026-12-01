@@ -471,8 +471,7 @@ export function GeneratorStudio() {
           {renderPreview()}
         </PreviewCanvas>
       </main>
+      <ToastContainer toasts={toasts.map(t => ({ ...t, onClose: () => removeToast(t.id) }))} />
     </div>
-    
-    <ToastContainer toasts={toasts.map(t => ({ ...t, onClose: () => removeToast(t.id) }))} />
   );
 }
